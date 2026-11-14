@@ -31,4 +31,9 @@ Hub.CATALOG = {
         about = "Tabletop roleplaying on fifth edition rules: character sheets from your WoW character, dice, checks and DM tools.",
         url = "https://github.com/grimscar/KorkronTabletop",
     },
+    {
+        id = "KorkronEnmity", name = "Enmity", icon = "Interface\\Icons\\Ability_Warrior_Sunder", slash = "KORKRONENMITY",
+        about = "An enmity list for fights: every enemy near you with your threat on it, its health, its cast and a letter your group shares. Click one to target it.",
+        url = "https://github.com/grimscar/KorkronEnmity",
+    },
 }

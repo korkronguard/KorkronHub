@@ -2,7 +2,7 @@
 ## Title: |cffc41f3bKor'kron|r Hub
 ## Notes: One place for all the Kor'kron mods: open any of them from a ring around the guild's emblem, and see the ones you don't have yet. Type /khub to open.
 ## Author: Grimscar
-## Version: 0.1.0
+## Version: 0.1.1
 ## SavedVariables: KorkronHubDB
 ## IconTexture: Interface\Icons\INV_BannerPVP_01
 

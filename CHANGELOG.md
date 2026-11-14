@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- **Kor'kron Enmity** joins the ring: an enmity list for fights, with every enemy near you, your threat on it, its
+  health, its cast and a letter your group shares. With Enmity installed, its Move and Lock buttons place the list.
+
 ## 0.1.0
 
 - First version: the Hub window with the guild's emblem in the middle and the Kor'kron mods in a ring around it
