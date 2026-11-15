@@ -1,11 +1,9 @@
--- Kor'kron Hub: the UI building blocks, in the Kor'kron look (UI/Style.lua).
 local _, Hub = ...
 
 local Style = Hub.Style
 local UI = {}
 Hub.UI = UI
 
--- a movable window that Escape closes, on its own frame level so windows don't show through each other
 function UI.CreateWindow(name, width, height, title)
     local frame = CreateFrame("Frame", name, UIParent)
     frame:SetSize(width, height)
@@ -25,7 +23,6 @@ function UI.CreateWindow(name, width, height, title)
     return frame
 end
 
--- lines: { text, ... } shown under the title in white, wrapped
 function UI.Tip(owner, title, ...)
     GameTooltip:SetOwner(owner, "ANCHOR_TOP")
     GameTooltip:AddLine(title)
@@ -35,7 +32,6 @@ function UI.Tip(owner, title, ...)
     GameTooltip:Show()
 end
 
--- onClick(self, mouseButton); labels show in capitals
 function UI.Button(parent, text, width, onClick)
     local btn = CreateFrame("Button", nil, parent)
     btn:SetSize(width or 100, 24)
@@ -45,7 +41,6 @@ function UI.Button(parent, text, width, onClick)
     return btn
 end
 
--- kind: "title", "body" or "bold" (Style.FONTS); labels that might be long cut with "..." unless wrap is asked for
 function UI.Text(parent, kind, size, color, wrap)
     local fs = parent:CreateFontString(nil, "OVERLAY")
     Style.Font(fs, kind, size, color)

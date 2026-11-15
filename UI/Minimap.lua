@@ -1,4 +1,3 @@
--- Kor'kron Hub: minimap button (drag to move around the minimap edge).
 local _, Hub = ...
 
 local MinimapButton = {}
@@ -27,7 +26,8 @@ function MinimapButton.Create()
     button:SetFrameStrata("MEDIUM")
     button:SetFrameLevel(8)
     button:RegisterForDrag("LeftButton")
-    Hub.Style.Ring(button, 31):SetTexture(Hub.EMBLEM)
+    Hub.Style.Crest(button, 31)
+    Hub.Style.HoverGlow(button, 31)
 
     button:SetScript("OnClick", function() Hub.Safe(Hub.Window.Toggle, Hub.Window) end)
     button:SetScript("OnDragStart", function(self) self:SetScript("OnUpdate", OnDragUpdate) end)

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2
+
+- **The guild's crest** is the centre of the ring and the minimap button now, in place of the Horde banner: the
+  Kor'kron Guard's tabard emblem on crimson. It also sits in the window's title band, as in every Kor'kron mod.
+  After updating, restart the game once (not just `/reload`) so the new art loads.
+- **Kor'kron Lexicon** joins the ring: the Horde's Orcish words and phrases with their meanings in English, each with
+  the source it comes from.
+
 ## 0.1.1
 
 - **Kor'kron Enmity** joins the ring: an enmity list for fights, with every enemy near you, your threat on it, its

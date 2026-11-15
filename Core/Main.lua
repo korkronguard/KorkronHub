@@ -1,4 +1,3 @@
--- Kor'kron Hub: startup and /khub.
 local ADDON_NAME, Hub = ...
 
 Hub:RegisterEvent("ADDON_LOADED", function(name)
@@ -12,7 +11,6 @@ Hub:RegisterEvent("PLAYER_LOGIN", function()
     Hub.MinimapButton.Create()
 end)
 
--- /khub errors is for sending problems to the author, so the help line leaves it out
 local function ShowErrors(rest)
     if rest == "clear" then
         Hub.errors = {}

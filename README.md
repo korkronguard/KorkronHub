@@ -1,6 +1,6 @@
 # Kor'kron Hub
 
-One place for every Kor'kron mod. The guild's emblem sits in the middle, with each Kor'kron mod in a ring around it.
+One place for every Kor'kron mod. The guild's crest sits in the middle, with each Kor'kron mod in a ring around it.
 
 ## How to use it
 

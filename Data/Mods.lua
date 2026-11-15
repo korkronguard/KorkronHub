@@ -1,7 +1,3 @@
--- Kor'kron Hub: the Kor'kron mods for everyone, in ring order. The Hub needs this list for the mods you don't
--- have (what they do, where to get them) and for installed ones that don't register with the Hub yet (an older
--- version: `slash` opens it). A mod without a `url` isn't published yet: only players who have it see it.
--- Other mods appear in the ring only by registering themselves.
 local _, Hub = ...
 
 Hub.CATALOG = {
@@ -35,5 +31,11 @@ Hub.CATALOG = {
         id = "KorkronEnmity", name = "Enmity", icon = "Interface\\Icons\\Ability_Warrior_Sunder", slash = "KORKRONENMITY",
         about = "An enmity list for fights: every enemy near you with your threat on it, its health, its cast and a letter your group shares. Click one to target it.",
         url = "https://github.com/grimscar/KorkronEnmity",
+    },
+    {
+        id = "KorkronLexicon", name = "Lexicon", icon = "Interface\\Icons\\Ability_Warrior_BattleShout",
+        slash = "KORKRONLEXICON",
+        about = "The Horde's Orcish words and phrases with their meanings in English, each with the source it comes from.",
+        url = "https://github.com/grimscar/KorkronLexicon",
     },
 }

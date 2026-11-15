@@ -1,5 +1,3 @@
--- Kor'kron Hub: the window. The guild's emblem in the middle, the Kor'kron mods in a ring around it, and under
--- the ring the picked mod: what it does, then its buttons (or where to get it).
 local _, Hub = ...
 
 local UI, Style = Hub.UI, Hub.Style
@@ -8,20 +6,19 @@ local Window = {}
 Hub.Window = Window
 
 local WIDTH = 360
-local RADIUS = 112                        -- ring centre to a mod's centre
-local NODE, EMBLEM = 52, 100              -- across
-local LABEL_H = 14                        -- a mod's name under its icon
-local RING_Y = -(Style.BAND + 12 + NODE / 2 + RADIUS) -- the ring's centre, below the title band
-local PANEL_Y = RING_Y - RADIUS - NODE / 2 - LABEL_H - 12 -- the divider under the ring
-local BODY_Y = PANEL_Y - 96               -- under the picked mod's name and three lines of "about"
+local RADIUS = 112
+local NODE, EMBLEM = 52, 100
+local LABEL_H = 14
+local RING_Y = -(Style.BAND + 12 + NODE / 2 + RADIUS)
+local PANEL_Y = RING_Y - RADIUS - NODE / 2 - LABEL_H - 12
+local BODY_Y = PANEL_Y - 96
 local BUTTON_W, BUTTON_GAP, PER_ROW, ROW_H = 104, 8, 3, 30
-local BOTTOM = 18                         -- space under the last row, the frame's edge included
+local BOTTOM = 18
 
 local frame, panel
 local nodes, buttons = {}, {}
-local selected -- the picked mod's id
+local selected
 
--- where mod i of n sits, from the ring's centre: the first at the top, the rest clockwise
 function Window.RingPoint(i, n, radius)
     local angle = math.pi / 2 - (i - 1) * 2 * math.pi / n
     return math.cos(angle) * radius, math.sin(angle) * radius
@@ -79,7 +76,6 @@ local function CreateButton()
     return btn
 end
 
--- the mod's buttons, three to a row, the first in red; returns the height they take
 local function DrawButtons(defs)
     for i, def in ipairs(defs) do
         local btn = buttons[i] or CreateButton()
@@ -98,7 +94,6 @@ local function DrawButtons(defs)
     return math.ceil(#defs / PER_ROW) * ROW_H
 end
 
--- returns the height the body takes
 local function DrawBody(mod)
     panel.note:Hide()
     panel.url:Hide()
@@ -136,9 +131,9 @@ end
 local function Build()
     frame = UI.CreateWindow("KorkronHubWindow", WIDTH, -BODY_Y + BOTTOM, "Kor'kron Hub")
 
-    local emblem = CreateFrame("Frame", nil, frame)
-    emblem:SetPoint("CENTER", frame, "TOP", 0, RING_Y)
-    Style.Emblem(emblem, EMBLEM):SetTexture(Hub.EMBLEM)
+    frame.centre = CreateFrame("Frame", nil, frame)
+    frame.centre:SetPoint("CENTER", frame, "TOP", 0, RING_Y)
+    Style.Emblem(frame.centre, EMBLEM)
 
     panel = {}
     local divider = Style.Divider(frame)
@@ -155,7 +150,6 @@ local function Build()
     panel.note:SetPoint("TOPLEFT", frame, "TOP", -WIDTH / 2 + 16, BODY_Y)
     panel.note:SetWidth(WIDTH - 32)
 
-    -- the address to copy: picked whole when clicked, and put back if someone types in it
     local url = CreateFrame("EditBox", nil, frame, "BackdropTemplate")
     Style.EditBox(url)
     url:SetSize(WIDTH - 32, 22)

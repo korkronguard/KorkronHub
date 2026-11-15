@@ -1,14 +1,9 @@
--- Kor'kron Hub: namespace, chat output, error capture, game events.
 local ADDON_NAME, Hub = ...
 
-KorkronHub = Hub -- the other Kor'kron mods call KorkronHub.Register
+KorkronHub = Hub
 
 Hub.name = ADDON_NAME
 Hub.TITLE = "|cffc41f3bKor'kron|r Hub"
-
--- the guild's emblem, in the middle of the ring and on the minimap button: a stand-in until the guild picks its
--- branding (then the in-game tabard, or the guild's own art shipped in a Media folder)
-Hub.EMBLEM = "Interface\\Icons\\INV_BannerPVP_01"
 
 local CHAT_TAG = "|cffc41f3bKor'kron Hub:|r "
 
@@ -16,10 +11,6 @@ function Hub:Print(text)
     DEFAULT_CHAT_FRAME:AddMessage(CHAT_TAG .. text)
 end
 
--- errors ------------------------------------------------------------------------
--- WoW hides addon errors by default, so a failure would silently stop a feature. Everything
--- event-, click- and command-driven runs through Safe: errors are kept for /khub errors
--- and announced once in chat (again after /khub errors clear).
 Hub.errors = {}
 
 local function RecordError(err)
@@ -58,8 +49,6 @@ function Hub.Safe(fn, ...)
     end
     return result
 end
-
--- game events --------------------------------------------------------------------
 
 local eventFrame = CreateFrame("Frame")
 local eventHandlers = {}
