@@ -38,4 +38,10 @@ Hub.CATALOG = {
         about = "The Horde's Orcish words and phrases with their meanings in English, each with the source it comes from.",
         url = "https://github.com/grimscar/KorkronLexicon",
     },
+    {
+        id = "KorkronGatheringLog", name = "Gathering Log", icon = "Interface\\Icons\\Trade_Mining",
+        slash = "KORKRONGATHERINGLOG",
+        about = "Every ore and herb, how many spawn points each zone has, and the tight clusters worth a loop.",
+        url = "https://github.com/grimscar/KorkronGatheringLog",
+    },
 }

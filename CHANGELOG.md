@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- **Kor'kron Gathering Log** joins the ring: every ore and herb, how many spawn points each zone has, and the tight
+  clusters worth a loop.
+
 ## 0.1.2
 
 - **The guild's crest** is the centre of the ring and the minimap button now, in place of the Horde banner: the
